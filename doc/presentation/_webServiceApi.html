@@ -325,9 +325,9 @@ example.com/api/index.php/v1/config/application?page[offset]=30&amp;page[limit]=
     <p><b>Query:</b></p>
     <ul>
         <li>pagination:    page[offset]=30&amp;page[limit]=30</li>
-        <li>filter:                  filter[catid]=2&amp;filter[state]=1</li>
+        <li>filter:                  filter[category]=2&amp;filter[state]=1</li>
         <li>sorting:            list[ordering]=created&amp;list[direction]=desc</li>
-        <li>fields:                fields[articles]=title,catid,state</li>
+        <li><s>fields:                fields[articles]=title,catid,state</s></li>
     </ul>
 </span>
             <span style="text-align: left;">
@@ -886,7 +886,7 @@ that is required to process basic table data.
 
 The CRUD definitions result in following API routes:
 
-| Command | &nbsp;endpoint                  | &nbsp;Comment                              |
+| Command | &nbsp;Endpoint                  | &nbsp;Comment                              |
 |:--------|:--------------------------------|:-------------------------------------------|
 | GET     | &nbsp;`v1/secondhand/books`     | &nbsp;lists all books with variables       |
 | GET     | &nbsp;`v1/secondhand/books/:id` | &nbsp;lists variables of book              |
@@ -2105,7 +2105,7 @@ $model = $this->getModel($modelName, '', ['ignore_request' => true, 'state' => $
 ## modelState collection
 
 Examples of modelState use collected in joomla component API projects. <br>
-Seen in standard controller functions `displayitems`, `displayList` ...
+Seen in standard controller functions `displayItems`, `displayList` ...
 
 
 ```php
